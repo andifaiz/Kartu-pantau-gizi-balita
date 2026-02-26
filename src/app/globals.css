@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+/* Custom Design Tokens untuk Kartu Pantau Gizi Balita */
+@theme {
+  /* Brand Colors - Biru */
+  --color-brand-50: #eaf4ff;
+  --color-brand-100: #d7e9ff;
+  --color-brand-200: #afcdfe;
+  --color-brand-500: #2f73da;
+  --color-brand-600: #2257a8;
+
+  /* Accent Colors - Hijau */
+  --color-accent-100: #d6f3e5;
+  --color-accent-500: #309666;
+  --color-accent-600: #247852;
+
+  /* Neutral */
+  --color-neutralSoft: #f7f9fc;
+
+  /* Text Colors */
+  --color-text-main: #27364a;
+  --color-text-muted: #5e6a7c;
+
+  /* Status Colors */
+  --color-status-dangerBg: #ffe4e4;
+  --color-status-dangerBorder: #f27b7b;
+  --color-status-dangerText: #c83434;
+
+  /* Border Radius */
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --radius-pill: 9999px;
+
+  /* Box Shadow */
+  --shadow-soft: 0 10px 30px rgba(15, 35, 52, 0.08);
+}
+
+/* Optional: Custom CSS untuk komponen tertentu */
+@layer components {
+  .card-soft {
+    @apply bg-white rounded-2xl shadow-soft;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-pill bg-brand-500 text-white font-semibold shadow-md hover:bg-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-200 transition-colors;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 rounded-pill bg-accent-500 text-white font-semibold shadow-md hover:bg-accent-600 transition-colors;
+    
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+}
